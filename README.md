@@ -32,11 +32,11 @@
 
 | # | Name | Affiliation | Email |
 |---|------|-------------|-------|
-| 1 | **Dr Yi Chen** | King Fahd University of Petroleum and Minerals (KFUPM), Dhahran 31261, Saudi Arabia | leo.chen@ieee.org |
+| 1 | **Dr Yi Chen** | Xian Jiaotong-Liverpool University (XJTLU), Suzhou, China | yi.chen02@xjtlu.edu.cn  |
 | 2 | **Dr Dehong Huo** | Newcastle University, UK | dehong.huo@newcastle.ac.uk |
 | 3 | **Dr Zhiqiang Chen** | Quzhou University, China | czq@qzc.edu.cn |
 
-> **Primary Contact:** leo.chen@ieee.org (Dr Yi Chen, Organiser 1)
+> **Primary Contact:** yi.chen02@xjtlu.edu.cn 
 
 ---
 
@@ -155,7 +155,7 @@ Strengthens the industrial-relevance profile of CEC and channels high-quality co
 | 🐙 Special Session GitHub | [github.com/industry-4-0/IEEE-CEC-2027-i4](https://github.com/industry-4-0/IEEE-CEC-2027-i4) |
 | 📄 MDPI Mathematics Special Issue | [mdpi.com/journal/mathematics/special_issues/07N44Y5553](https://www.mdpi.com/journal/mathematics/special_issues/07N44Y5553) |
 | 🌐 Conference Website | [ieeecec.org/2027](https://ieeecec.org/2027) |
-| 📧 Primary Contact | [leo.chen@ieee.org](mailto:leo.chen@ieee.org) |
+| 📧 Primary Contact | [yi.chen02@xjtlu.edu.cn ](mailto:yi.chen02@xjtlu.edu.cn ) |
 
 </div>
 
