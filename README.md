@@ -50,7 +50,6 @@ IEEE CEC 2027 is held in **Edinburgh, Scotland**, a city renowned for its world-
 
 | Classification System | Grade | Note |
 |:----------------------|:-----:|------|
-| **KFUPM Classification** | **A\*** | Highest grade |
 | **CCF Ranking** | **C** | China Computer Federation |
 | **Tsinghua University Ranking** | **B** | Conference grading scheme |
 
