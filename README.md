@@ -36,7 +36,6 @@
 | 2 | **Dr Dehong Huo** | Newcastle University, UK | dehong.huo@newcastle.ac.uk |
 | 3 | **Dr Zhiqiang Chen** | Quzhou University, China | czq@qzc.edu.cn |
 
-> **Primary Contact:** yi.chen02@xjtlu.edu.cn 
 
 ---
 
