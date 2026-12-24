@@ -153,7 +153,7 @@ Strengthens the industrial-relevance profile of CEC and channels high-quality co
 |:--------:|:----:|
 | 📤 Paper Submission System | [edas.info/N35695](https://edas.info/N35695) |
 | 🐙 Special Session GitHub | [github.com/industry-4-0/IEEE-CEC-2027-i4-X](https://github.com/industry-4-0/IEEE-CEC-2027-i4-X) |
-| 📄 MDPI Mathematics Special Issue | [mdpi.com/journal/mathematics/special_issues/07N44Y5553](https://www.mdpi.com/journal/mathematics/special_issues/07N44Y5553) |
+| 📄 MDPI Mathematics Special Issue | https://www.mdpi.com/journal/mathematics/special_issues/255H8YB6TR |
 | 🌐 Conference Website | [ieeecec.org/2027](https://ieeecec.org/2027) |
 | 📧 Primary Contact | [yi.chen02@xjtlu.edu.cn ](mailto:yi.chen02@xjtlu.edu.cn ) |
 
